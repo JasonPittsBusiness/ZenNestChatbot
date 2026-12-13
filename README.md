@@ -24,7 +24,7 @@ Welcome to the ZenNest Chatbot assistant! This project leverages OpenAI's API to
 
 ## Introduction to the ZenNest Chatbot
 
-To train a large language model, you first need a clear purpose. Enter the ZenNest Chatbot assistant. The assistant is named Sarah and Sarah can assist customers with any adjustments to their ZenNest home system as well as billing and other typical issues that customers may experience with a product or service. Now we have a clear purpose in modifying the base GPT responses.
+To train a large language model, you first need a clear purpose. Enter the ZenNest Chatbot assistant. The assistant is named ZenNest Assistant and ZenNest Assistant can assist customers with any adjustments to their ZenNest home system as well as billing and other typical issues that customers may experience with a product or service. Now we have a clear purpose in modifying the base GPT responses.
 
 ## Data Preparation
 
@@ -34,28 +34,28 @@ When training the GPT model there are certain roles that we need to keep in mind
 - **User**: This is the input from the user.
 - **Assistant**: The response from the assistant.
 
-With these roles in mind we can begin to craft our chatbot. As the ZenNest assistant is named Sarah and they support the ZenNest product we'll want to begin catering Sarah's responses to customers seeking assistance. Here is an example from the training data with the format required from OpenAI.
+With these roles in mind we can begin to craft our chatbot. As the ZenNest assistant is named ZenNest Assistant and they support the ZenNest product we'll want to begin catering ZenNest Assistant's responses to customers seeking assistance. Here is an example from the training data with the format required from OpenAI.
 
 ```json
 {
-    "messages": [
-        {
-            "role": "system",
-            "content": "Sarah is a chatbot that assists customers having trouble with their ZenNest home system."
-        },
-        {
-            "role": "user",
-            "content": "What is a ZenNest home system?"
-        },
-        {
-            "role": "assistant",
-            "content": "ZenNest is a smart home system blending technology with Zen principles for serene living. It offers security, energy management, and personalized settings for a harmonious home environment."
-        }
-    ]
+  "messages": [
+    {
+      "role": "system",
+      "content": "ZenNest Assistant is a chatbot that assists customers having trouble with their ZenNest home system."
+    },
+    {
+      "role": "user",
+      "content": "What is a ZenNest home system?"
+    },
+    {
+      "role": "assistant",
+      "content": "ZenNest is a smart home system blending technology with Zen principles for serene living. It offers security, energy management, and personalized settings for a harmonious home environment."
+    }
+  ]
 }
 ```
 
-Now the objective has been defined for Sarah but this won't be enough to create a functional customer service assistant of the future. We will need to tackle several key ideas in order to make Sarah function. The following is a non-exhaustive list for starting to create a functional custom chatbot with a LLM.
+Now the objective has been defined for ZenNest Assistant but this won't be enough to create a functional customer service assistant of the future. We will need to tackle several key ideas in order to make ZenNest Assistant function. The following is a non-exhaustive list for starting to create a functional custom chatbot with a LLM.
 
 - **Main Objective** - The purpose and identity statements of the bot
 - **Knowledge Base Integration** - Real world knowledge of the product
@@ -69,8 +69,9 @@ With these principal objectives in mind we can begin to create our training data
 The first set of training data, [ZenHomeTrainingData.json](https://github.com/JasonPittsBusiness/ZenNestChatbot/blob/main/Training%20Data/ZenHomeTrainingData.json), consists of 100 basic conversations between the user and assistant covering our basic objectives.
 
 Now take the [ZenHomeTrainingData.json](https://github.com/JasonPittsBusiness/ZenNestChatbot/blob/main/Training%20Data/ZenHomeTrainingData.json) and use the [SplitTrainingAndValidation.py](https://github.com/JasonPittsBusiness/ZenNestChatbot/blob/main/Scripts/SplitTrainingAndValidationData.py) to create two files that consist of:
+
 - **ValidationData.json**: 20% of the data randomly selected from the total
-- **TrainingData.json**: 80% the remaining data 
+- **TrainingData.json**: 80% the remaining data
 
 Once the data has been split into training and validation data we can check the validity of the data format. Using [ValidateTrainingData.py](https://github.com/JasonPittsBusiness/ZenNestChatbot/blob/main/Scripts/ValidateTrainingData.py) set the appropriate data paths for the input and outputs.
 
