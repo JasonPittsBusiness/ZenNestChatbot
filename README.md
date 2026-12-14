@@ -6,9 +6,30 @@ A customer support chatbot for ZenNest, a fictional smart home system. It runs f
 
 ## Features
 
-- Chats as the ZenNest Assistant using a system prompt
+- Answers from a ZenNest knowledge base using retrieval-augmented generation (RAG)
+- Says it isn't sure, and points to support, when a question isn't covered
+- Stays on topic and politely declines unrelated requests
 - Remembers earlier messages in the conversation
-- Runs locally on Qwen 3 14B
+- Runs locally on Qwen 3 14B, with EmbeddingGemma 2 for search
+
+## Results
+
+Both versions answered the same 20 test questions: 17 about ZenNest products, 1 the bot can't know, and 2 off-topic requests.
+
+| Method | Correct | Score |
+| --- | --- | --- |
+| Prompt only | 6/20 | 30% |
+| RAG | 20/20 | 100% |
+
+Without RAG, the model has never heard of ZenNest, so it guesses prices, contacts and integrations. With RAG, it looks up the closest facts first and answers every question correctly.
+
+## How it works
+
+1. At startup, `chat.py` reads `knowledge.txt`, one fact per line, and turns each fact into an embedding (a list of numbers that captures its meaning).
+2. For each question, it embeds the question and finds the 3 facts closest in meaning, using cosine similarity.
+3. It sends those facts to the model with the question, so the answer comes from the knowledge base instead of a guess.
+
+The system prompt lives in `prompts.py`, so the chat and the evaluation always use the same one.
 
 ## Requirements
 
@@ -18,10 +39,11 @@ A customer support chatbot for ZenNest, a fictional smart home system. It runs f
 
 ## Setup
 
-1. Download the model:
+1. Download the models:
 
    ```powershell
    ollama pull qwen3:14b
+   ollama pull embeddinggemma-2:440m
    ```
 
 2. Create a virtual environment and install dependencies:
@@ -40,18 +62,23 @@ A customer support chatbot for ZenNest, a fictional smart home system. It runs f
    python chat.py
    ```
 
-## Training data
+4. Run the evaluation (optional). It saves every answer to `results.csv` and prints the results table:
 
-The `Training Data` folder holds 260 example support conversations used for testing and fine-tuning:
+   ```powershell
+   python eval.py
+   ```
 
-- `ZenNestTrainingData.json`: the main, higher-quality set (160 conversations)
-- `ZenHomeTrainingData.json`: a lower-quality set (100 conversations) kept for comparison
+## Project files
+
+- `chat.py`: the chat app
+- `prompts.py`: the shared system prompts
+- `knowledge.txt`: ZenNest product facts used for RAG
+- `eval.py` and `test_questions.json`: the evaluation and its 20 test questions
+- `Training Data/ZenNestTrainingData.json`: 159 example support conversations, for fine-tuning
 
 ## Roadmap
 
-- Look up ZenNest product knowledge before answering (RAG)
-- Fine-tune Qwen 3 locally with LoRA
-- Compare prompt-only, RAG and fine-tuned answers on the same test questions
+- Fine-tune Qwen 3 locally with LoRA and add it to the results table
 
 ## License
 

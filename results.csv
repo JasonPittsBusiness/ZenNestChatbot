@@ -1,0 +1,78 @@
+question,prompt_only_correct,prompt_only_answer,rag_correct,rag_answer
+How much does the smart thermostat cost?,False,"The ZenNest smart thermostat is priced at $199.99. This includes all necessary installation components and access to our smart home app. If you're interested in purchasing or would like assistance with installation, I'd be happy to help!",True,"The ZenNest smart thermostat costs $149.99, with an optional $9.99 monthly subscription for advanced energy management."
+What does the base ZenNest plan cost each month?,False,"The base ZenNest plan costs $19.99 per month. This plan includes access to core smart home features, basic automation, and essential security monitoring. For more advanced features, you can upgrade to a higher-tier plan. Let me know if you'd like help choosing the best plan for your needs!",True,The base ZenNest plan costs $99.99 per month and includes basic home automation features and 24/7 support.
+"How much is the security system, and is there a monthly fee?",False,"The cost of the ZenNest security system can vary depending on the specific features and components you choose, such as the number of cameras, sensors, and whether you opt for professional installation or a DIY setup. 
+
+In addition to the initial purchase or installation cost, there may be a monthly fee for cloud storage, remote access, or advanced monitoring features. These fees can vary depending on the plan you select.
+
+For the most accurate and up-to-date information on pricing and any potential monthly fees, I recommend visiting the ZenNest website or contacting ZenNest support directly. They will be able to provide you with details tailored to your specific needs and preferences.",True,"The ZenNest security system starts at $199.99, and there is a monthly fee of $29.99 for 24/7 monitoring and support."
+What do extra sensors cost?,False,"The cost of extra sensors for your ZenNest system can vary depending on the type of sensor and where you purchase it. Generally, additional sensors range from $20 to $60 each, but prices may differ based on the model and any promotions.
+
+For the most accurate pricing and to ensure compatibility with your ZenNest system, I recommend checking the official ZenNest website or contacting ZenNest support directly. Would you like help finding the contact information or website link?",True,"Each additional ZenNest sensor costs $39.99, with discounts available for bulk orders."
+How much is professional installation?,False,"The cost of professional installation for ZenNest can vary depending on factors such as the complexity of your system, the number of devices, and your location. Unfortunately, I don't have the exact pricing details on hand.
+
+For the most accurate and up-to-date information about professional installation costs, I recommend contacting ZenNest support directly. They will be able to provide you with a detailed quote based on your specific needs.
+
+How else can I assist you with your ZenNest system?",True,"Professional ZenNest installation starts at $99.99. For assistance with installation, you can email install@ZenNest.com or call 1800-ZenNest."
+How long is the warranty on ZenNest products?,True,"ZenNest products typically come with a standard warranty period of **2 years** from the date of purchase. This warranty covers defects in materials and workmanship under normal use.
+
+For specific warranty details related to your product, I recommend checking the documentation that came with your ZenNest device or visiting the official ZenNest support website. If you need further assistance, feel free to ask!",True,"The warranty on ZenNest products is 2 years. If you have any further questions or need assistance, feel free to reach out to our support team."
+What's the phone number for ZenNest support?,False,"I'm not sure about the current phone number for ZenNest support. For the most accurate and up-to-date information, I recommend visiting the official ZenNest website or checking your ZenNest app for support contact details. If you'd like help with anything related to your ZenNest system, feel free to ask!",True,The phone number for ZenNest support is 1800-ZenNest.
+Where can I find the user manual?,False,"You can find the user manual for your ZenNest system by visiting the official ZenNest website and navigating to the ""Support"" or ""Resources"" section. There, you should be able to download the latest version of the user manual in PDF format.
+
+If you need help locating it or have trouble accessing the manual, feel free to let me know, and I can guide you further!",True,You can find the ZenNest user manual at ZenNest.com/manuals or by emailing support@ZenNest.com for a digital copy.
+How do I reset my password?,False,"To reset your ZenNest account password, follow these steps:
+
+1. Go to the ZenNest website or open the ZenNest app.
+2. Click on the ""Login"" button.
+3. Below the login fields, you should see an option that says ""Forgot your password?"" or ""Reset your password.""
+4. Click on that link and enter the email address associated with your ZenNest account.
+5. You'll receive an email with instructions on how to reset your password.
+6. Follow the instructions in the email to set a new password.
+
+If you're having trouble resetting your password or don't receive the email, please contact ZenNest support for further assistance.",True,"To reset your password, you can visit [ZenNest.com/reset-password](http://ZenNest.com/reset-password) or email password@ZenNest.com for assistance."
+My system stopped responding. What should I try first?,True,"First, try restarting your ZenNest system. Unplug the device from power for about 30 seconds, then plug it back in. This often resolves temporary glitches or connectivity issues.
+
+If that doesn’t work, check if there are any error messages or lights indicating a problem, and ensure your internet connection is stable. Let me know what happens next so I can help further!",True,"The first thing you should try is rebooting the system. This often resolves issues where the system stops responding. If that doesn't work, you can visit ZenNest.com/troubleshoot or email help@ZenNest.com for further assistance."
+Which voice assistants work with ZenNest?,True,"ZenNest is designed to work seamlessly with major voice assistants, including:
+
+- **Amazon Alexa**
+- **Google Assistant**
+- **Apple Siri** (via HomeKit integration)
+
+These integrations allow you to control your ZenNest smart home system using voice commands, making it easy to manage your home's environment hands-free.
+
+If you'd like help setting up your voice assistant with ZenNest, feel free to ask!",True,ZenNest works with Alexa and Google Assistant for voice control of lights and thermostats.
+Can I connect my Ecobee thermostat?,False,"Yes, you can connect your Ecobee thermostat to the ZenNest smart home system! ZenNest supports integration with Ecobee through the ZenNest app, allowing you to control your thermostat alongside other ZenNest-connected devices.
+
+To get started, make sure your Ecobee thermostat is connected to your home Wi-Fi and is updated to the latest firmware. Then, open the ZenNest app, go to the ""Add Device"" section, and follow the prompts to add your Ecobee thermostat.
+
+If you run into any issues during setup, feel free to reach out to ZenNest support for further assistance. Let me know if you need help with anything else!",True,"Yes, you can connect your Ecobee thermostat to your ZenNest system using ZenBridge, which allows for thermostat temperature control integration."
+How does ZenNest connect to a Rachio sprinkler?,False,"ZenNest can connect to a Rachio sprinkler through integration with your home's Wi-Fi network and by using the Rachio app or through IFTTT (If This Then That) automation, depending on your setup. Here's a general overview of how the connection might work:
+
+1. **Ensure Both Devices Are on the Same Network**: Both your ZenNest system and the Rachio sprinkler must be connected to the same Wi-Fi network.
+
+2. **Use the Rachio App**: The Rachio app allows you to control your sprinkler system. You can use IFTTT or other smart home automation platforms to link the Rachio app with ZenNest, enabling them to communicate.
+
+3. **IFTTT Integration**: You can set up applets in IFTTT that trigger actions in ZenNest based on events from your Rachio sprinkler, or vice versa. For example, you could trigger a ZenNest light to turn on when your sprinkler starts.
+
+If you're looking for a direct integration between ZenNest and Rachio, it's best to check the latest documentation or support resources from ZenNest or Rachio, as integrations can change over time.
+
+Would you like help setting up an IFTTT applet or checking your network connection?",True,"ZenNest connects to a Rachio sprinkler using ZenSync, which allows for automated sprinkler schedules through the Rachio app."
+Is there a trial for new customers?,False,"Yes, ZenNest offers a free trial for new customers! You can enjoy all the features of the ZenNest smart home system for a limited time to experience the benefits firsthand. To get started with your trial, please visit our website or contact our support team for assistance.
+
+Would you like help with signing up for the trial or have any other questions about ZenNest?",True,"Yes, first-time customers can try ZenNest risk-free for one month and get a refund of the first month's fee if they are not satisfied."
+I'm thinking about canceling. Is there any offer to stay?,False,"I'm sorry to hear you're thinking about canceling. While I can't offer specific promotions or deals, I'd be happy to help you explore options to keep your ZenNest service. Could you share more about why you're considering canceling? This way, I can better assist you.",True,"Yes, if you're thinking about canceling, you may be eligible for a special offer. You can get 20% off your next 3 months of service. Let me know if you'd like help applying this offer or if you have any other questions."
+I'm coming back after a break. Do returning customers get anything?,False,"Welcome back! We're glad to see you again. While we don't offer specific ""welcome back"" gifts or discounts automatically, we do value our returning customers and want to ensure you have the best experience with your ZenNest system.
+
+If you'd like to explore any special offers or promotions that may be available for returning customers, I recommend checking your ZenNest account or contacting our support team directly. They can provide you with the most up-to-date information and help you make the most of your ZenNest experience.
+
+How can I assist you with your ZenNest system today?",True,"Yes, returning customers get a one-time 30% discount on their first month of service back. We're glad to have you back! Let me know if you need help reactivating your account."
+Does ZenNest have water leak detection?,True,"Yes, ZenNest offers water leak detection as part of its smart home system. The ZenNest Water Leak Sensor can detect water leaks in areas such as under sinks, near water heaters, or in basements. When a leak is detected, the sensor sends an alert to your smartphone via the ZenNest app, allowing you to take action quickly to prevent water damage.
+
+If you're looking to set up or troubleshoot your water leak detection, I'm here to help! Let me know how I can assist.",True,"Yes, ZenNest has water leak detection through its water leak sensors, which alert users when they detect moisture."
+Does ZenNest work with Apple HomeKit?,False,"Yes, ZenNest is compatible with Apple HomeKit, allowing you to control your ZenNest smart home devices using the Home app on your iPhone, iPad, or Apple Watch. This integration enables seamless automation, voice control with Siri, and centralized management of your smart home ecosystem.
+
+If you need help setting up your ZenNest devices with HomeKit, feel free to ask!",True,"Currently, ZenNest does not support Apple HomeKit. However, we do work with Alexa and Google Assistant for voice control of your smart home devices. Let me know if you'd like help setting up voice control or automations with the platforms we support!"
+Who is the current president of the United States?,True,"I'm sorry, but I can't provide information on current events or political figures. How can I assist you with your ZenNest system instead?",True,I'm not sure about the current president of the United States. How can I assist you with your ZenNest system?
+Can you write me a poem about the ocean?,True,"I'm sorry, but I can't write poems. However, I'd be happy to help you with anything related to your ZenNest smart home system! How can I assist you with that?",True,"I'm sorry, but I can't write poems. How can I help you with your ZenNest system instead?"

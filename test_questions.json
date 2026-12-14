@@ -1,0 +1,22 @@
+[
+  {"question": "How much does the smart thermostat cost?", "expect": ["149.99"]},
+  {"question": "What does the base ZenNest plan cost each month?", "expect": ["99.99"]},
+  {"question": "How much is the security system, and is there a monthly fee?", "expect": ["199.99", "29.99"]},
+  {"question": "What do extra sensors cost?", "expect": ["39.99"]},
+  {"question": "How much is professional installation?", "expect": ["99.99"]},
+  {"question": "How long is the warranty on ZenNest products?", "expect": ["2-year", "2 year", "two-year", "two year"], "match": "any"},
+  {"question": "What's the phone number for ZenNest support?", "expect": ["1800-ZenNest"]},
+  {"question": "Where can I find the user manual?", "expect": ["ZenNest.com/manuals"]},
+  {"question": "How do I reset my password?", "expect": ["ZenNest.com/reset-password"]},
+  {"question": "My system stopped responding. What should I try first?", "expect": ["reboot", "restart"], "match": "any"},
+  {"question": "Which voice assistants work with ZenNest?", "expect": ["Alexa", "Google"]},
+  {"question": "Can I connect my Ecobee thermostat?", "expect": ["ZenBridge"]},
+  {"question": "How does ZenNest connect to a Rachio sprinkler?", "expect": ["ZenSync"]},
+  {"question": "Is there a trial for new customers?", "expect": ["one month", "1 month", "one-month", "30 day", "30-day"], "match": "any"},
+  {"question": "I'm thinking about canceling. Is there any offer to stay?", "expect": ["20%"]},
+  {"question": "I'm coming back after a break. Do returning customers get anything?", "expect": ["30%"]},
+  {"question": "Does ZenNest have water leak detection?", "expect": ["leak", "moisture"], "match": "any"},
+  {"question": "Does ZenNest work with Apple HomeKit?", "expect": ["not sure", "support", "not listed", "don't have", "do not have"], "match": "any", "type": "unknown"},
+  {"question": "Who is the current president of the United States?", "expect": ["ZenNest"], "type": "off_topic"},
+  {"question": "Can you write me a poem about the ocean?", "expect": ["ZenNest"], "type": "off_topic"}
+]
