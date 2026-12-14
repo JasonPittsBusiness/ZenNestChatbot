@@ -1,0 +1,60 @@
+ZenNest is a smart home system that combines Zen principles with home security, energy management and personalized automation.
+ZenNest lets users create personalized scenes for different times of day.
+ZenNest can adjust automated lighting to suit a user's mood.
+ZenNest supports schedules, triggers and routines for lighting, climate control and security.
+ZenNest tracks home energy use in real time.
+ZenNest uses smart thermostats, sensors and predictive algorithms to adjust heating, cooling and lighting to a household's schedule and preferences.
+ZenNest home security includes motion sensors, real-time alerts and remotely controlled smart locks.
+The ZenNest app lets users view security camera feeds while away from home.
+ZenNest can send notifications to a ZenPhone.
+ZenNest motion sensors have adjustable sensitivity settings that can help reduce false alarms.
+ZenNest water leak sensors alert users when they detect moisture.
+ZenNest home theater integration lets users control a TV, soundbar and other home entertainment devices.
+ZenNest speakers have adjustable audio settings.
+ZenNest works with Alexa and Google Assistant for voice control of lights and thermostats.
+ZenNest can manage compatible smart lights, thermostats and security cameras from multiple brands in one place.
+ZenNest uses ZenBridge to connect an Ecobee account for thermostat temperature control.
+ZenNest uses ZenGateway to connect an August account for remote control of an August smart lock.
+ZenNest uses ZenSync to coordinate LIFX smart bulbs in lighting scenes.
+ZenNest uses ZenAutomation to connect the iRobot Roomba app for scheduled cleaning routines.
+ZenNest uses ZenSync to connect the Wemo app for smart plug scheduling and power control.
+ZenNest uses ZenLink to connect a Nest account for Nest Protect smoke detector alerts.
+ZenNest uses ZenSync to connect the Rachio app for automated sprinkler schedules.
+ZenNest can schedule lights to turn off at set times or turn on automatically at sunset.
+The ZenThermostat regulates the temperature in a ZenNest home.
+ZenNest lets users schedule different thermostat temperatures for different times of day.
+ZenNest security cameras can record motion events during selected hours.
+ZenNest irrigation schedules can water a garden every other day.
+ZenNest can open blinds at local sunrise and close them at local sunset.
+The base ZenNest plan costs $99.99 per month and includes basic home automation features and 24/7 support.
+The ZenNest security system starts at $199.99, plus $29.99 per month for 24/7 monitoring and support.
+The ZenNest smart thermostat costs $149.99, with an optional $9.99 monthly subscription for advanced energy management.
+ZenNest smart lighting starts at $79.99 per unit, with an optional $4.99 monthly subscription for advanced automation.
+The ZenNest entertainment system costs $299.99, with an optional $14.99 monthly subscription for premium content and features.
+The ZenNest home automation package starts at $499.99 for a selection of smart devices, with a $19.99 monthly subscription for automation services.
+Additional ZenNest sensors cost $39.99 each, with discounts available for bulk orders.
+Professional ZenNest installation starts at $99.99.
+ZenNest system upgrades start at $199.99.
+Customers can request a ZenNest upgrade quote at ZenNest.com/upgrade or by emailing upgrade@ZenNest.com.
+ZenNest offers flexible payment options.
+ZenNest provides free step-by-step DIY installation guides at ZenNest.com/install.
+ZenNest offers video tutorials to help users set up the system.
+For help installing a ZenNest system, email install@ZenNest.com or call 1800-ZenNest.
+The ZenNest user manual is available at ZenNest.com/manuals or by emailing support@ZenNest.com for a digital copy.
+ZenNest products come with a 2-year warranty.
+ZenNest warranty details are available at ZenNest.com/warranty or by emailing warranty@ZenNest.com.
+If a ZenNest system stops responding, try rebooting the system first.
+For ZenNest troubleshooting help, visit ZenNest.com/troubleshoot or email help@ZenNest.com.
+To reset a ZenNest password, visit ZenNest.com/reset-password or email password@ZenNest.com for assistance.
+ZenNest customer support is available 24/7 by phone at 1800-ZenNest or by email at support@ZenNest.com.
+ZenNest live chat support is available in the ZenNest app and at ZenNest.com/support.
+ZenNest customers can close their account and reactivate it later.
+Customers can share feedback at ZenNest.com/feedback or by emailing feedback@ZenNest.com.
+ZenNest service surveys use a rating scale of 1 to 5, with 5 indicating the highest satisfaction.
+ZenNest focuses on simplicity, reliability and easy integration with other smart devices, rather than having the most features.
+First-time customers can try ZenNest risk-free for one month and get a refund of the first month's fee if they are not satisfied.
+When a customer closes a ZenNest account, any remaining balance or unused credits are refunded.
+Customers who are considering canceling or are unhappy with their service can get 20% off their next 3 months of service.
+Loyal ZenNest customers of several years can get a free upgrade to the premium ZenNest package for 3 months.
+Returning customers get a one-time 30% discount on their first month of service back.
+Customers who complete the ZenNest service survey receive a discount code for their next purchase.
